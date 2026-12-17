@@ -30,7 +30,7 @@ function PlayControls(loopy){
 		// PLAY BUTTON
 		var buttonDOM = page.addComponent(new PlayButton({
 			icon: 0,
-			label: "Play",
+			label: "运行",
 			tooltip: isMacLike ? "⌘-Enter" : "control-enter",
 			onclick: function(){
 				loopy.setMode(Loopy.MODE_PLAY);
